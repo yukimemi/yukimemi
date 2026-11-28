@@ -49,14 +49,14 @@ Lately: jj-first workflows and tooling for running AI coding agents side by side
 <!-- releases:start -->
 | Repo | Release | Date |
 | --- | --- | --- |
-| [magi](https://github.com/yukimemi/magi) | [`v0.266.2`](https://github.com/yukimemi/magi/releases/tag/v0.266.2) | 2026-11-27 |
+| [magi](https://github.com/yukimemi/magi) | [`v0.270.0`](https://github.com/yukimemi/magi/releases/tag/v0.270.0) | 2026-11-28 |
+| [engawa](https://github.com/yukimemi/engawa) | [`v0.1.2`](https://github.com/yukimemi/engawa/releases/tag/v0.1.2) | 2026-11-28 |
+| [kagi](https://github.com/yukimemi/kagi) | [`v0.7.1`](https://github.com/yukimemi/kagi/releases/tag/v0.7.1) | 2026-11-28 |
+| [shoka](https://github.com/yukimemi/shoka) | [`v0.26.1`](https://github.com/yukimemi/shoka/releases/tag/v0.26.1) | 2026-11-28 |
 | [teravars](https://github.com/yukimemi/teravars) | [`v0.7.0`](https://github.com/yukimemi/teravars/releases/tag/v0.7.0) | 2026-11-26 |
 | [shikigami](https://github.com/yukimemi/shikigami) | [`v0.23.0`](https://github.com/yukimemi/shikigami/releases/tag/v0.23.0) | 2026-11-24 |
 | [yui](https://github.com/yukimemi/yui) | [`v0.20.0`](https://github.com/yukimemi/yui/releases/tag/v0.20.0) | 2026-11-23 |
 | [mihari](https://github.com/yukimemi/mihari) | [`v0.3.0`](https://github.com/yukimemi/mihari/releases/tag/v0.3.0) | 2026-11-23 |
-| [todoke](https://github.com/yukimemi/todoke) | [`v2.5.0`](https://github.com/yukimemi/todoke/releases/tag/v2.5.0) | 2026-11-22 |
-| [omp-deck](https://github.com/yukimemi/omp-deck) | [`v0.15.0`](https://github.com/yukimemi/omp-deck/releases/tag/v0.15.0) | 2026-11-16 |
-| [komorebi-downloads](https://github.com/yukimemi/komorebi-downloads) | [`v0.1.0`](https://github.com/yukimemi/komorebi-downloads/releases/tag/v0.1.0) | 2026-11-15 |
 <!-- releases:end -->
 
 ### 🐍 Activity
