@@ -49,14 +49,14 @@ Lately: jj-first workflows and tooling for running AI coding agents side by side
 <!-- releases:start -->
 | Repo | Release | Date |
 | --- | --- | --- |
-| [mihari](https://github.com/yukimemi/mihari) | [`v0.9.1`](https://github.com/yukimemi/mihari/releases/tag/v0.9.1) | 2026-11-30 |
-| [shun](https://github.com/yukimemi/shun) | [`v5.6.12`](https://github.com/yukimemi/shun/releases/tag/v5.6.12) | 2026-11-30 |
-| [engawa](https://github.com/yukimemi/engawa) | [`v0.11.0`](https://github.com/yukimemi/engawa/releases/tag/v0.11.0) | 2026-11-30 |
-| [magi](https://github.com/yukimemi/magi) | [`v0.273.0`](https://github.com/yukimemi/magi/releases/tag/v0.273.0) | 2026-11-30 |
+| [shoka](https://github.com/yukimemi/shoka) | [`v0.27.0`](https://github.com/yukimemi/shoka/releases/tag/v0.27.0) | 2026-12-01 |
+| [omp-deck](https://github.com/yukimemi/omp-deck) | [`v0.16.0`](https://github.com/yukimemi/omp-deck/releases/tag/v0.16.0) | 2026-12-01 |
+| [shun](https://github.com/yukimemi/shun) | [`v5.6.13`](https://github.com/yukimemi/shun/releases/tag/v5.6.13) | 2026-12-01 |
+| [engawa](https://github.com/yukimemi/engawa) | [`v0.12.0`](https://github.com/yukimemi/engawa/releases/tag/v0.12.0) | 2026-12-01 |
+| [magi](https://github.com/yukimemi/magi) | [`v0.274.0`](https://github.com/yukimemi/magi/releases/tag/v0.274.0) | 2026-12-01 |
+| [mihari](https://github.com/yukimemi/mihari) | [`v0.9.3`](https://github.com/yukimemi/mihari/releases/tag/v0.9.3) | 2026-12-01 |
 | [kagi](https://github.com/yukimemi/kagi) | [`v0.7.1`](https://github.com/yukimemi/kagi/releases/tag/v0.7.1) | 2026-11-28 |
-| [shoka](https://github.com/yukimemi/shoka) | [`v0.26.1`](https://github.com/yukimemi/shoka/releases/tag/v0.26.1) | 2026-11-28 |
 | [teravars](https://github.com/yukimemi/teravars) | [`v0.7.0`](https://github.com/yukimemi/teravars/releases/tag/v0.7.0) | 2026-11-26 |
-| [shikigami](https://github.com/yukimemi/shikigami) | [`v0.23.0`](https://github.com/yukimemi/shikigami/releases/tag/v0.23.0) | 2026-11-24 |
 <!-- releases:end -->
 
 ### 🐍 Activity
