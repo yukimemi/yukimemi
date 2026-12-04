@@ -49,13 +49,13 @@ Lately: jj-first workflows and tooling for running AI coding agents side by side
 <!-- releases:start -->
 | Repo | Release | Date |
 | --- | --- | --- |
-| [shun](https://github.com/yukimemi/shun) | [`v5.6.16`](https://github.com/yukimemi/shun/releases/tag/v5.6.16) | 2026-12-03 |
-| [teravars](https://github.com/yukimemi/teravars) | [`v0.8.0`](https://github.com/yukimemi/teravars/releases/tag/v0.8.0) | 2026-12-03 |
+| [magi](https://github.com/yukimemi/magi) | [`v0.277.0`](https://github.com/yukimemi/magi/releases/tag/v0.277.0) | 2026-12-04 |
+| [engawa](https://github.com/yukimemi/engawa) | [`v0.14.0`](https://github.com/yukimemi/engawa/releases/tag/v0.14.0) | 2026-12-04 |
+| [teravars](https://github.com/yukimemi/teravars) | [`v0.9.0`](https://github.com/yukimemi/teravars/releases/tag/v0.9.0) | 2026-12-03 |
+| [shun](https://github.com/yukimemi/shun) | [`v5.6.17`](https://github.com/yukimemi/shun/releases/tag/v5.6.17) | 2026-12-03 |
 | [mihari](https://github.com/yukimemi/mihari) | [`v0.10.0`](https://github.com/yukimemi/mihari/releases/tag/v0.10.0) | 2026-12-02 |
-| [magi](https://github.com/yukimemi/magi) | [`v0.275.1`](https://github.com/yukimemi/magi/releases/tag/v0.275.1) | 2026-12-02 |
 | [shoka](https://github.com/yukimemi/shoka) | [`v0.27.0`](https://github.com/yukimemi/shoka/releases/tag/v0.27.0) | 2026-12-01 |
 | [omp-deck](https://github.com/yukimemi/omp-deck) | [`v0.16.0`](https://github.com/yukimemi/omp-deck/releases/tag/v0.16.0) | 2026-12-01 |
-| [engawa](https://github.com/yukimemi/engawa) | [`v0.12.0`](https://github.com/yukimemi/engawa/releases/tag/v0.12.0) | 2026-12-01 |
 | [kagi](https://github.com/yukimemi/kagi) | [`v0.7.1`](https://github.com/yukimemi/kagi/releases/tag/v0.7.1) | 2026-11-28 |
 <!-- releases:end -->
 
