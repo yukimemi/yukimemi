@@ -49,14 +49,14 @@ Lately: jj-first workflows and tooling for running AI coding agents side by side
 <!-- releases:start -->
 | Repo | Release | Date |
 | --- | --- | --- |
-| [magi](https://github.com/yukimemi/magi) | [`v0.281.1`](https://github.com/yukimemi/magi/releases/tag/v0.281.1) | 2026-12-06 |
-| [noren.nvim](https://github.com/yukimemi/noren.nvim) | [`v0.2.0`](https://github.com/yukimemi/noren.nvim/releases/tag/v0.2.0) | 2026-12-06 |
-| [teravars](https://github.com/yukimemi/teravars) | [`v0.11.0`](https://github.com/yukimemi/teravars/releases/tag/v0.11.0) | 2026-12-06 |
-| [omp-deck](https://github.com/yukimemi/omp-deck) | [`v0.18.1`](https://github.com/yukimemi/omp-deck/releases/tag/v0.18.1) | 2026-12-06 |
-| [kagi](https://github.com/yukimemi/kagi) | [`v0.7.2`](https://github.com/yukimemi/kagi/releases/tag/v0.7.2) | 2026-12-06 |
-| [kiri](https://github.com/yukimemi/kiri) | [`v0.3.1`](https://github.com/yukimemi/kiri/releases/tag/v0.3.1) | 2026-12-05 |
-| [engawa](https://github.com/yukimemi/engawa) | [`v0.15.0`](https://github.com/yukimemi/engawa/releases/tag/v0.15.0) | 2026-12-05 |
-| [shun](https://github.com/yukimemi/shun) | [`v5.6.17`](https://github.com/yukimemi/shun/releases/tag/v5.6.17) | 2026-12-03 |
+| [magi](https://github.com/yukimemi/magi) | [`v0.286.1`](https://github.com/yukimemi/magi/releases/tag/v0.286.1) | 2026-12-07 |
+| [omp-term.nvim](https://github.com/yukimemi/omp-term.nvim) | [`v0.2.0`](https://github.com/yukimemi/omp-term.nvim/releases/tag/v0.2.0) | 2026-12-07 |
+| [shoka](https://github.com/yukimemi/shoka) | [`v0.27.1`](https://github.com/yukimemi/shoka/releases/tag/v0.27.1) | 2026-12-07 |
+| [shikigami](https://github.com/yukimemi/shikigami) | [`v0.23.2`](https://github.com/yukimemi/shikigami/releases/tag/v0.23.2) | 2026-12-07 |
+| [rvpm](https://github.com/yukimemi/rvpm) | [`v3.52.1`](https://github.com/yukimemi/rvpm/releases/tag/v3.52.1) | 2026-12-07 |
+| [omp-deck](https://github.com/yukimemi/omp-deck) | [`v0.18.4`](https://github.com/yukimemi/omp-deck/releases/tag/v0.18.4) | 2026-12-07 |
+| [kiri](https://github.com/yukimemi/kiri) | [`v0.5.1`](https://github.com/yukimemi/kiri/releases/tag/v0.5.1) | 2026-12-07 |
+| [shun](https://github.com/yukimemi/shun) | [`v6.0.0`](https://github.com/yukimemi/shun/releases/tag/v6.0.0) | 2026-12-07 |
 <!-- releases:end -->
 
 ### 🐍 Activity
