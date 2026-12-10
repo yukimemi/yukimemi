@@ -49,6 +49,7 @@ Lately: jj-first workflows and tooling for running AI coding agents side by side
 <!-- releases:start -->
 | Repo | Release | Date |
 | --- | --- | --- |
+| [noren.nvim](https://github.com/yukimemi/noren.nvim) | [`v0.3.0`](https://github.com/yukimemi/noren.nvim/releases/tag/v0.3.0) | 2026-12-10 |
 | [irodori.nvim](https://github.com/yukimemi/irodori.nvim) | [`v0.1.0`](https://github.com/yukimemi/irodori.nvim/releases/tag/v0.1.0) | 2026-12-09 |
 | [magi](https://github.com/yukimemi/magi) | [`v0.286.7`](https://github.com/yukimemi/magi/releases/tag/v0.286.7) | 2026-12-09 |
 | [rvpm](https://github.com/yukimemi/rvpm) | [`v3.53.1`](https://github.com/yukimemi/rvpm/releases/tag/v3.53.1) | 2026-12-09 |
@@ -56,7 +57,6 @@ Lately: jj-first workflows and tooling for running AI coding agents side by side
 | [shun](https://github.com/yukimemi/shun) | [`v6.0.1`](https://github.com/yukimemi/shun/releases/tag/v6.0.1) | 2026-12-09 |
 | [teravars](https://github.com/yukimemi/teravars) | [`v0.13.0`](https://github.com/yukimemi/teravars/releases/tag/v0.13.0) | 2026-12-08 |
 | [kiri.nvim](https://github.com/yukimemi/kiri.nvim) | [`v0.1.0`](https://github.com/yukimemi/kiri.nvim/releases/tag/v0.1.0) | 2026-12-08 |
-| [noren.nvim](https://github.com/yukimemi/noren.nvim) | [`v0.2.1`](https://github.com/yukimemi/noren.nvim/releases/tag/v0.2.1) | 2026-12-08 |
 <!-- releases:end -->
 
 ### 🐍 Activity
