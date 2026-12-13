@@ -49,14 +49,14 @@ Lately: jj-first workflows and tooling for running AI coding agents side by side
 <!-- releases:start -->
 | Repo | Release | Date |
 | --- | --- | --- |
-| [rvpm](https://github.com/yukimemi/rvpm) | [`v3.54.0`](https://github.com/yukimemi/rvpm/releases/tag/v3.54.0) | 2026-12-12 |
-| [engawa](https://github.com/yukimemi/engawa) | [`v0.15.1`](https://github.com/yukimemi/engawa/releases/tag/v0.15.1) | 2026-12-12 |
-| [magi](https://github.com/yukimemi/magi) | [`v0.286.8`](https://github.com/yukimemi/magi/releases/tag/v0.286.8) | 2026-12-12 |
-| [patto.nvim](https://github.com/yukimemi/patto.nvim) | [`v0.1.0`](https://github.com/yukimemi/patto.nvim/releases/tag/v0.1.0) | 2026-12-12 |
-| [omp-term.nvim](https://github.com/yukimemi/omp-term.nvim) | [`v0.2.7`](https://github.com/yukimemi/omp-term.nvim/releases/tag/v0.2.7) | 2026-12-12 |
-| [irodori.nvim](https://github.com/yukimemi/irodori.nvim) | [`v0.3.1`](https://github.com/yukimemi/irodori.nvim/releases/tag/v0.3.1) | 2026-12-12 |
-| [shoka](https://github.com/yukimemi/shoka) | [`v0.31.0`](https://github.com/yukimemi/shoka/releases/tag/v0.31.0) | 2026-12-12 |
-| [lumiris.nvim](https://github.com/yukimemi/lumiris.nvim) | [`v0.1.0`](https://github.com/yukimemi/lumiris.nvim/releases/tag/v0.1.0) | 2026-12-12 |
+| [mihari](https://github.com/yukimemi/mihari) | [`v0.10.2`](https://github.com/yukimemi/mihari/releases/tag/v0.10.2) | 2026-12-13 |
+| [magi](https://github.com/yukimemi/magi) | [`v0.287.2`](https://github.com/yukimemi/magi/releases/tag/v0.287.2) | 2026-12-13 |
+| [engawa](https://github.com/yukimemi/engawa) | [`v0.17.1`](https://github.com/yukimemi/engawa/releases/tag/v0.17.1) | 2026-12-13 |
+| [omp-deck](https://github.com/yukimemi/omp-deck) | [`v0.19.0`](https://github.com/yukimemi/omp-deck/releases/tag/v0.19.0) | 2026-12-13 |
+| [omp-term.nvim](https://github.com/yukimemi/omp-term.nvim) | [`v0.3.0`](https://github.com/yukimemi/omp-term.nvim/releases/tag/v0.3.0) | 2026-12-13 |
+| [irodori.nvim](https://github.com/yukimemi/irodori.nvim) | [`v0.4.0`](https://github.com/yukimemi/irodori.nvim/releases/tag/v0.4.0) | 2026-12-13 |
+| [yui](https://github.com/yukimemi/yui) | [`v0.21.0`](https://github.com/yukimemi/yui/releases/tag/v0.21.0) | 2026-12-13 |
+| [rvpm](https://github.com/yukimemi/rvpm) | [`v3.55.0`](https://github.com/yukimemi/rvpm/releases/tag/v3.55.0) | 2026-12-13 |
 <!-- releases:end -->
 
 ### 🐍 Activity
