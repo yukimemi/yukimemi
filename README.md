@@ -37,11 +37,11 @@ Lately: jj-first workflows and tooling for running AI coding agents side by side
 <!-- zenn:start -->
 | Article | Date |
 | --- | --- |
+| [Neovim のターミナルでコマンド行を ciw したくて noren.nvim を作った](https://zenn.dev/yukimemi/articles/2026-12-14-noren) | 2026-12-14 |
 | [Chat で頼んで、設計からリリースまでつなぐ magi](https://zenn.dev/yukimemi/articles/2026-10-10-magi) | 2026-10-11 |
 | [Vim風操作と即時P2P同期を備えたローカルガントチャート yaiba](https://zenn.dev/yukimemi/articles/2026-08-08-yaiba) | 2026-08-08 |
 | [ライブ設定を直接編集、リポジトリが自動追従する dotfiles マネージャー yui](https://zenn.dev/yukimemi/articles/2026-06-13-yui) | 2026-06-13 |
 | [複数プロジェクトのテンプレを束ねる kata](https://zenn.dev/yukimemi/articles/2026-05-24-kata) | 2026-05-24 |
-| [ルールベースでファイルや URL を届ける Rust 製ディスパッチャ todoke を作った](https://zenn.dev/yukimemi/articles/2026-04-25-todoke) | 2026-04-25 |
 <!-- zenn:end -->
 
 ### 📦 Recent releases
@@ -49,8 +49,8 @@ Lately: jj-first workflows and tooling for running AI coding agents side by side
 <!-- releases:start -->
 | Repo | Release | Date |
 | --- | --- | --- |
+| [magi](https://github.com/yukimemi/magi) | [`v0.287.5`](https://github.com/yukimemi/magi/releases/tag/v0.287.5) | 2026-12-14 |
 | [mihari](https://github.com/yukimemi/mihari) | [`v0.10.2`](https://github.com/yukimemi/mihari/releases/tag/v0.10.2) | 2026-12-13 |
-| [magi](https://github.com/yukimemi/magi) | [`v0.287.2`](https://github.com/yukimemi/magi/releases/tag/v0.287.2) | 2026-12-13 |
 | [engawa](https://github.com/yukimemi/engawa) | [`v0.17.1`](https://github.com/yukimemi/engawa/releases/tag/v0.17.1) | 2026-12-13 |
 | [omp-deck](https://github.com/yukimemi/omp-deck) | [`v0.19.0`](https://github.com/yukimemi/omp-deck/releases/tag/v0.19.0) | 2026-12-13 |
 | [omp-term.nvim](https://github.com/yukimemi/omp-term.nvim) | [`v0.3.0`](https://github.com/yukimemi/omp-term.nvim/releases/tag/v0.3.0) | 2026-12-13 |
