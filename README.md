@@ -49,14 +49,14 @@ Lately: jj-first workflows and tooling for running AI coding agents side by side
 <!-- releases:start -->
 | Repo | Release | Date |
 | --- | --- | --- |
+| [mihari](https://github.com/yukimemi/mihari) | [`v0.13.1`](https://github.com/yukimemi/mihari/releases/tag/v0.13.1) | 2026-12-19 |
+| [kiri](https://github.com/yukimemi/kiri) | [`v0.12.0`](https://github.com/yukimemi/kiri/releases/tag/v0.12.0) | 2026-12-19 |
+| [omp-term.nvim](https://github.com/yukimemi/omp-term.nvim) | [`v0.3.3`](https://github.com/yukimemi/omp-term.nvim/releases/tag/v0.3.3) | 2026-12-19 |
+| [teravars](https://github.com/yukimemi/teravars) | [`v0.14.0`](https://github.com/yukimemi/teravars/releases/tag/v0.14.0) | 2026-12-19 |
 | [magi](https://github.com/yukimemi/magi) | [`v0.288.0`](https://github.com/yukimemi/magi/releases/tag/v0.288.0) | 2026-12-17 |
 | [rvpm](https://github.com/yukimemi/rvpm) | [`v3.56.0`](https://github.com/yukimemi/rvpm/releases/tag/v3.56.0) | 2026-12-16 |
-| [mihari](https://github.com/yukimemi/mihari) | [`v0.11.0`](https://github.com/yukimemi/mihari/releases/tag/v0.11.0) | 2026-12-16 |
-| [omp-term.nvim](https://github.com/yukimemi/omp-term.nvim) | [`v0.3.2`](https://github.com/yukimemi/omp-term.nvim/releases/tag/v0.3.2) | 2026-12-16 |
 | [kiri.nvim](https://github.com/yukimemi/kiri.nvim) | [`v0.2.0`](https://github.com/yukimemi/kiri.nvim/releases/tag/v0.2.0) | 2026-12-16 |
-| [kiri](https://github.com/yukimemi/kiri) | [`v0.9.0`](https://github.com/yukimemi/kiri/releases/tag/v0.9.0) | 2026-12-16 |
 | [lumiris.nvim](https://github.com/yukimemi/lumiris.nvim) | [`v0.1.1`](https://github.com/yukimemi/lumiris.nvim/releases/tag/v0.1.1) | 2026-12-15 |
-| [engawa](https://github.com/yukimemi/engawa) | [`v0.17.1`](https://github.com/yukimemi/engawa/releases/tag/v0.17.1) | 2026-12-13 |
 <!-- releases:end -->
 
 ### 🐍 Activity
