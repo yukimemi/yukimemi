@@ -49,9 +49,9 @@ Lately: jj-first workflows and tooling for running AI coding agents side by side
 <!-- releases:start -->
 | Repo | Release | Date |
 | --- | --- | --- |
+| [magi](https://github.com/yukimemi/magi) | [`v0.288.3`](https://github.com/yukimemi/magi/releases/tag/v0.288.3) | 2026-12-22 |
 | [mihari](https://github.com/yukimemi/mihari) | [`v0.15.0`](https://github.com/yukimemi/mihari/releases/tag/v0.15.0) | 2026-12-21 |
 | [omp-term.nvim](https://github.com/yukimemi/omp-term.nvim) | [`v0.4.2`](https://github.com/yukimemi/omp-term.nvim/releases/tag/v0.4.2) | 2026-12-21 |
-| [magi](https://github.com/yukimemi/magi) | [`v0.288.2`](https://github.com/yukimemi/magi/releases/tag/v0.288.2) | 2026-12-21 |
 | [kiri](https://github.com/yukimemi/kiri) | [`v0.13.1`](https://github.com/yukimemi/kiri/releases/tag/v0.13.1) | 2026-12-20 |
 | [kiri.nvim](https://github.com/yukimemi/kiri.nvim) | [`v0.4.0`](https://github.com/yukimemi/kiri.nvim/releases/tag/v0.4.0) | 2026-12-20 |
 | [teravars](https://github.com/yukimemi/teravars) | [`v0.14.0`](https://github.com/yukimemi/teravars/releases/tag/v0.14.0) | 2026-12-19 |
