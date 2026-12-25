@@ -49,6 +49,7 @@ Lately: jj-first workflows and tooling for running AI coding agents side by side
 <!-- releases:start -->
 | Repo | Release | Date |
 | --- | --- | --- |
+| [omp-deck](https://github.com/yukimemi/omp-deck) | [`v0.20.0`](https://github.com/yukimemi/omp-deck/releases/tag/v0.20.0) | 2026-12-25 |
 | [magi](https://github.com/yukimemi/magi) | [`v0.288.3`](https://github.com/yukimemi/magi/releases/tag/v0.288.3) | 2026-12-22 |
 | [mihari](https://github.com/yukimemi/mihari) | [`v0.15.0`](https://github.com/yukimemi/mihari/releases/tag/v0.15.0) | 2026-12-21 |
 | [omp-term.nvim](https://github.com/yukimemi/omp-term.nvim) | [`v0.4.2`](https://github.com/yukimemi/omp-term.nvim/releases/tag/v0.4.2) | 2026-12-21 |
@@ -56,7 +57,6 @@ Lately: jj-first workflows and tooling for running AI coding agents side by side
 | [kiri.nvim](https://github.com/yukimemi/kiri.nvim) | [`v0.4.0`](https://github.com/yukimemi/kiri.nvim/releases/tag/v0.4.0) | 2026-12-20 |
 | [teravars](https://github.com/yukimemi/teravars) | [`v0.14.0`](https://github.com/yukimemi/teravars/releases/tag/v0.14.0) | 2026-12-19 |
 | [rvpm](https://github.com/yukimemi/rvpm) | [`v3.56.0`](https://github.com/yukimemi/rvpm/releases/tag/v3.56.0) | 2026-12-16 |
-| [lumiris.nvim](https://github.com/yukimemi/lumiris.nvim) | [`v0.1.1`](https://github.com/yukimemi/lumiris.nvim/releases/tag/v0.1.1) | 2026-12-15 |
 <!-- releases:end -->
 
 ### 🐍 Activity
