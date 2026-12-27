@@ -49,6 +49,7 @@ Lately: jj-first workflows and tooling for running AI coding agents side by side
 <!-- releases:start -->
 | Repo | Release | Date |
 | --- | --- | --- |
+| [todoke](https://github.com/yukimemi/todoke) | [`v2.6.0`](https://github.com/yukimemi/todoke/releases/tag/v2.6.0) | 2026-12-27 |
 | [patto.nvim](https://github.com/yukimemi/patto.nvim) | [`v0.2.0`](https://github.com/yukimemi/patto.nvim/releases/tag/v0.2.0) | 2026-12-26 |
 | [omp-term.nvim](https://github.com/yukimemi/omp-term.nvim) | [`v0.4.4`](https://github.com/yukimemi/omp-term.nvim/releases/tag/v0.4.4) | 2026-12-26 |
 | [omp-deck](https://github.com/yukimemi/omp-deck) | [`v0.20.0`](https://github.com/yukimemi/omp-deck/releases/tag/v0.20.0) | 2026-12-25 |
@@ -56,7 +57,6 @@ Lately: jj-first workflows and tooling for running AI coding agents side by side
 | [mihari](https://github.com/yukimemi/mihari) | [`v0.15.0`](https://github.com/yukimemi/mihari/releases/tag/v0.15.0) | 2026-12-21 |
 | [kiri](https://github.com/yukimemi/kiri) | [`v0.13.1`](https://github.com/yukimemi/kiri/releases/tag/v0.13.1) | 2026-12-20 |
 | [kiri.nvim](https://github.com/yukimemi/kiri.nvim) | [`v0.4.0`](https://github.com/yukimemi/kiri.nvim/releases/tag/v0.4.0) | 2026-12-20 |
-| [teravars](https://github.com/yukimemi/teravars) | [`v0.14.0`](https://github.com/yukimemi/teravars/releases/tag/v0.14.0) | 2026-12-19 |
 <!-- releases:end -->
 
 ### 🐍 Activity
