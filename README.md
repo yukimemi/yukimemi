@@ -32,6 +32,12 @@ Lately: jj-first workflows and tooling for running AI coding agents side by side
 | [silentsaver.nvim](https://github.com/yukimemi/silentsaver.nvim) | Silent, versioned file backups |
 | [lumiris.nvim](https://github.com/yukimemi/lumiris.nvim) | Colorscheme rotation that learns what you like |
 
+### 🎉 Play
+
+| | Project | What it does |
+| --- | --- | --- |
+| <img src="https://raw.githubusercontent.com/yukimemi/party/main/public/favicon.svg" alt="party" width="20" height="20"> | [party](https://github.com/yukimemi/party) | Party games on everyone's phones, with sound in sync — play at [yukimemi.party](https://yukimemi.party) |
+
 ### 📝 Latest on [Zenn](https://zenn.dev/yukimemi)
 
 <!-- zenn:start -->
