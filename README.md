@@ -49,14 +49,14 @@ Lately: jj-first workflows and tooling for running AI coding agents side by side
 <!-- releases:start -->
 | Repo | Release | Date |
 | --- | --- | --- |
-| [futae](https://github.com/yukimemi/futae) | [`v0.10.0`](https://github.com/yukimemi/futae/releases/tag/v0.10.0) | 2026-12-31 |
-| [omp-term.nvim](https://github.com/yukimemi/omp-term.nvim) | [`v0.5.1`](https://github.com/yukimemi/omp-term.nvim/releases/tag/v0.5.1) | 2026-12-30 |
+| [omp-term.nvim](https://github.com/yukimemi/omp-term.nvim) | [`v0.7.0`](https://github.com/yukimemi/omp-term.nvim/releases/tag/v0.7.0) | 2027-01-01 |
+| [magi](https://github.com/yukimemi/magi) | [`v0.289.0`](https://github.com/yukimemi/magi/releases/tag/v0.289.0) | 2027-01-01 |
+| [futae](https://github.com/yukimemi/futae) | [`v0.12.0`](https://github.com/yukimemi/futae/releases/tag/v0.12.0) | 2027-01-01 |
+| [shoka](https://github.com/yukimemi/shoka) | [`v0.32.0`](https://github.com/yukimemi/shoka/releases/tag/v0.32.0) | 2027-01-01 |
 | [mihari](https://github.com/yukimemi/mihari) | [`v0.16.0`](https://github.com/yukimemi/mihari/releases/tag/v0.16.0) | 2026-12-30 |
 | [engawa](https://github.com/yukimemi/engawa) | [`v0.18.0`](https://github.com/yukimemi/engawa/releases/tag/v0.18.0) | 2026-12-30 |
 | [kaishin](https://github.com/yukimemi/kaishin) | [`v0.7.6`](https://github.com/yukimemi/kaishin/releases/tag/v0.7.6) | 2026-12-30 |
 | [omp-deck](https://github.com/yukimemi/omp-deck) | [`v0.21.0`](https://github.com/yukimemi/omp-deck/releases/tag/v0.21.0) | 2026-12-29 |
-| [todoke](https://github.com/yukimemi/todoke) | [`v2.6.0`](https://github.com/yukimemi/todoke/releases/tag/v2.6.0) | 2026-12-27 |
-| [patto.nvim](https://github.com/yukimemi/patto.nvim) | [`v0.2.0`](https://github.com/yukimemi/patto.nvim/releases/tag/v0.2.0) | 2026-12-26 |
 <!-- releases:end -->
 
 ### 🐍 Activity
